@@ -1,0 +1,18 @@
+# Google Calendar credentials
+credentials.json
+token.json
+
+# Virtual environments
+rag_agent_env/
+rag_agent_env_clean/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local databases
+*.db
+
+# Temporary test files
+test.txt
+test_output.txt
